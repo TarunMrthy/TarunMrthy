@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 380" width="490" height="380">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+
+.row { opacity: 0; animation: fadeIn 0.35s ease forwards; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+</style>
+<rect width="490" height="380" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<rect width="490" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="490" height="10" fill="#161b22"/>
+<line x1="0" y1="34" x2="490" y2="34" stroke="#30363d" stroke-width="1"/>
+<circle cx="18" cy="17" r="5" fill="#ff5f56"/>
+<circle cx="34" cy="17" r="5" fill="#ffbd2e"/>
+<circle cx="50" cy="17" r="5" fill="#27c93f"/>
+<text x="72" y="21" fill="#8b949e" font-size="12">tarun@github — neofetch</text>
+<g class="row" style="animation-delay:0.15s"><text x="24" y="78" fill="#39d353" font-weight="600">User     </text><text x="112" y="78" fill="#e6edf3">Tarun Eswar (@TarunMrthy)</text></g><g class="row" style="animation-delay:0.26s"><text x="24" y="106" fill="#39d353" font-weight="600">Role     </text><text x="112" y="106" fill="#e6edf3">B.E. CSE &#x27;27 · MVJCE, Bengaluru</text></g><g class="row" style="animation-delay:0.37s"><text x="24" y="134" fill="#39d353" font-weight="600">Focus    </text><text x="112" y="134" fill="#e6edf3">Cloud Engineering · Data Analytics · SWE</text></g><g class="row" style="animation-delay:0.48s"><text x="24" y="162" fill="#39d353" font-weight="600">Now      </text><text x="112" y="162" fill="#e6edf3">Reframe (SNH&#x27;26) · AWS &amp; Terraform IaC</text></g><g class="row" style="animation-delay:0.59s"><text x="24" y="190" fill="#39d353" font-weight="600">Shipped  </text><text x="112" y="190" fill="#e6edf3">RealityGuard AI · Veritas · Stego Detector</text></g><g class="row" style="animation-delay:0.7s"><text x="24" y="218" fill="#39d353" font-weight="600">Cloud    </text><text x="112" y="218" fill="#e6edf3">AWS · Terraform (HCL) · Docker · Linux</text></g><g class="row" style="animation-delay:0.81s"><text x="24" y="246" fill="#39d353" font-weight="600">Data     </text><text x="112" y="246" fill="#e6edf3">SQL · Python · Pandas · Power BI · Excel</text></g><g class="row" style="animation-delay:0.92s"><text x="24" y="274" fill="#39d353" font-weight="600">Code     </text><text x="112" y="274" fill="#e6edf3">Java (DSA) · React · TypeScript · FastAPI</text></g><g class="row" style="animation-delay:1.03s"><text x="24" y="302" fill="#39d353" font-weight="600">Off-Keys </text><text x="112" y="302" fill="#e6edf3">Beatboxing · Dancing · Hot Wheels Hunting</text></g><g class="row" style="animation-delay:1.14s"><text x="24" y="330" fill="#39d353" font-weight="600">Contact  </text><text x="112" y="330" fill="#e6edf3">taruneswar2020@gmail.com</text></g>
+<text x="24" y="362" fill="#8b949e" font-size="11">tarun@github ~ $ status: open to internships &amp; placements</text>
+</svg>
