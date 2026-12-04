@@ -23,6 +23,7 @@ else:
 rects = []
 months = []
 seen_months = set()
+last_month_x = -999
 
 for idx, d in enumerate(days):
     pos = idx + offset
@@ -40,8 +41,10 @@ for idx, d in enumerate(days):
         ym = d["date"][:7]
         if ym not in seen_months:
             seen_months.add(ym)
-            label = datetime.strptime(d["date"], "%Y-%m-%d").strftime("%b")
-            months.append(f'<text x="{x}" y="{TOP - 10}" fill="#8b949e" font-size="10">{label}</text>')
+            if x - last_month_x >= 32:
+                label = datetime.strptime(d["date"], "%Y-%m-%d").strftime("%b")
+                months.append(f'<text x="{x}" y="{TOP - 10}" fill="#8b949e" font-size="10">{label}</text>')
+                last_month_x = x
 
     rects.append(
         f'<rect class="cell" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
