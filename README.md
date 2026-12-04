@@ -30,5 +30,5 @@ B.E. Computer Science '27. Focused on cloud automation, data pipelines, and appl
 
 ---
 
-*Off the
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
