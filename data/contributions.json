@@ -1,49 +1,14 @@
 {
   "username": "TarunMrthy",
-  "total": 33,
+  "total": 36,
   "current_streak": 3,
   "longest_streak": 3,
   "best_day": {
     "date": "2026-12-05",
-    "count": 11,
+    "count": 14,
     "level": 4
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1507,7 +1472,7 @@
     {
       "date": "2026-09-25",
       "count": 3,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-26",
@@ -1517,7 +1482,7 @@
     {
       "date": "2026-09-27",
       "count": 3,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-28",
@@ -1852,17 +1817,22 @@
     {
       "date": "2026-12-03",
       "count": 3,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-04",
       "count": 10,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-05",
-      "count": 11,
+      "count": 14,
       "level": 4
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ]
 }
