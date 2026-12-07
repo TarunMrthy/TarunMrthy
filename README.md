@@ -8,9 +8,4 @@
     </tr>
   </table>
 
-  <br><br>
-
-  <h3>Contribution Activity</h3>
-  <img src="./contrib-heatmap.svg" width="860" alt="Tarun's GitHub Contributions" />
-
 </div>
