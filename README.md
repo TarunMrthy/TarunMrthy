@@ -1,11 +1,10 @@
-<div align="center">
-
-  <h3>About Me</h3>
-  <table>
-    <tr>
-      <td valign="top"><img src="./tarun-ascii.svg" width="370" alt="Tarun Portrait" /></td>
-      <td valign="top"><img src="./info-card.svg" width="490" alt="Tarun Profile Card" /></td>
-    </tr>
-  </table>
-
-</div>
+<p align="center"><img src="./profile-card.svg" width="100%" alt="Tarun E — GitHub Profile" /></p>
+<p align="center">
+  <sub>
+    <a href="[ADD_REALITYGUARD_AI_URL]">RealityGuard AI</a> ·
+    <a href="[ADD_PIPELINE_PULSE_URL]">Pipeline Pulse</a> ·
+    <a href="https://github.com/TarunMrthy/webmorph-snh-wd-02-reframe-">Reframe</a> ·
+    <a href="[ADD_LINKEDIN_URL]">LinkedIn</a> ·
+    <a href="mailto:taruneswar2020@gmail.com">Email</a>
+  </sub>
+</p>
