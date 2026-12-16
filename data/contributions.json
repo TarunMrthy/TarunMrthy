@@ -1,7 +1,7 @@
 {
   "username": "TarunMrthy",
-  "total": 76,
-  "current_streak": 11,
+  "total": 77,
+  "current_streak": 1,
   "longest_streak": 11,
   "best_day": {
     "date": "2026-12-05",
@@ -1841,6 +1841,11 @@
     },
     {
       "date": "2026-12-15",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-16",
       "count": 0,
       "level": 0
     }
